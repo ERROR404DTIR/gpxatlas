@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 180" role="img" aria-labelledby="t d">
+<title id="t">GPX Atlas route trace</title><desc id="d">A route line animates across a simple elevation profile.</desc>
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#36c9a5"/><stop offset="1" stop-color="#65a8ff"/></linearGradient></defs>
+<rect width="720" height="180" rx="18" fill="#101827"/>
+<path d="M34 140 C110 130 112 78 190 96 S280 148 350 105 450 48 510 78 610 110 686 30" fill="none" stroke="#28384d" stroke-width="16" stroke-linecap="round"/>
+<path d="M34 140 C110 130 112 78 190 96 S280 148 350 105 450 48 510 78 610 110 686 30" fill="none" stroke="url(#g)" stroke-width="5" stroke-linecap="round" stroke-dasharray="900" stroke-dashoffset="900"><animate attributeName="stroke-dashoffset" from="900" to="0" dur="4s" fill="freeze"/></path>
+<circle cx="34" cy="140" r="7" fill="#36c9a5"/><circle cx="686" cy="30" r="7" fill="#65a8ff"/>
+<text x="34" y="28" fill="#dbeafe" font-family="sans-serif" font-size="16" font-weight="700">GPX ATLAS</text>
+<text x="686" y="160" fill="#94a3b8" font-family="sans-serif" font-size="12" text-anchor="end">LOCAL ROUTE ANALYSIS</text></svg>
